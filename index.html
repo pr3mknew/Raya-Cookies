@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Raya Cookies</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Blinking Raya Light Effect */
+        .logo-container {
+            position: relative;
+            display: inline-block;
+            padding: 8px; /* Space for the "lights" */
+        }
+
+        .navbar-logo {
+            border-radius: 50%; /* Makes the logo circular */
+            position: relative;
+            z-index: 2;
+        }
+
+        /* The light effect */
+        .logo-container::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            border-radius: 50%;
+            /* Festive colors: Green and Gold */
+            box-shadow: 0 0 15px #2E7D32, 0 0 30px #D4AF37;
+            animation: rayaBlink 1.5s infinite alternate;
+            z-index: 1;
+        }
+
+        @keyframes rayaBlink {
+            0% { opacity: 0.4; transform: scale(0.95); }
+            100% { opacity: 1; transform: scale(1.05); }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-warning">
+  <div class="container"> 
+    <a class="navbar-brand d-flex align-items-center" href="home.html">
+      <div class="logo-container me-2">
+        <img src="shoplogo.png" alt="Logo" width="80" height="80" class="navbar-logo">
+      </div>
+      <span>Sweet Raya Cookies Shop</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="home" class="text-center p-5 bg-light">
+  <div class="container">
+    <h1>Welcome to Sweet Raya Cookies Shop</h1>
+    <p>Enjoy our delicious homemade Hari Raya cookies made with traditional recipes. 
+       Perfect for sharing with family and guests during the festive season.</p>
+    <a href="menu.html" class="btn btn-warning shadow">Order Now</a>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

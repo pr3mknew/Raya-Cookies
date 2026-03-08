@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Sweet Raya Cookies</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Ensuring internal navigation scroll is smooth */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Matching the card hover with your specific request */
+        .card:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover; /* Keeps cookie images from stretching */
+        }
+
+        section {
+            padding-top: 80px; /* Prevents navbar from covering titles when scrolling */
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-warning sticky-top shadow">
+  <div class="container"> 
+    <a class="navbar-brand d-flex align-items-center" href="home.html">
+      <div class="logo-container me-2">
+        <img src="shoplogo.png" alt="Logo" width="60" height="60" class="navbar-logo">
+      </div>
+      <span>Sweet Raya Cookies Shop</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#best">Best Selling</a></li>
+        <li class="nav-item"><a class="nav-link" href="#traditional">Traditional</a></li>
+        <li class="nav-item"><a class="nav-link" href="#new">New</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5">
+    <section id="best">
+        <h2 class="text-center mb-4 fw-bold" style="color: var(--raya-green);">Best Selling</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="chocchip.jpg" class="card-img-top" alt="Chocolate Chip">
+                    <div class="card-body text-center">
+                        <h5>Chocolate Chip Cookies</h5>
+                        <p class="text-muted">RM15</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="Crumb.jpg" class="card-img-top" alt="Almond Crunch">
+                    <div class="card-body text-center">
+                        <h5>Almond Crunch Cookies</h5>
+                        <p class="text-muted">RM18</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+                    </div>
+                </div>
+            </div>
+			<div <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="alm.jpeg" class="card-img-top" alt="Suji Cookies">
+                    <div class="card-body text-center">
+                        <h5>Almond London</h5>
+                        <p class="text-muted">RM17</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+        </div>
+    </section>
+
+    <section id="traditional">
+        <h2 class="text-center mb-4 fw-bold" style="color: var(--raya-green);">Traditional & Classic</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="kuih.png" class="card-img-top" alt="Semperit">
+                    <div class="card-body text-center">
+                        <h5>Semperit</h5>
+                        <p class="text-muted">RM15</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="bah.jpeg" class="card-img-top" alt="Bahulu">
+                    <div class="card-body text-center">
+                        <h5>Bahulu</h5>
+                        <p class="text-muted">RM16</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+                    </div>
+                </div>
+            </div>
+			<div <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="remp.jpg" class="card-img-top" alt="Suji Cookies">
+                    <div class="card-body text-center">
+                        <h5>Rempeyek</h5>
+                        <p class="text-muted">RM15</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+        </div>
+    </section>
+
+    <section id="new">
+        <h2 class="text-center mb-4 fw-bold" style="color: var(--raya-green);">New & Unique</h2>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="corn.jpg" class="card-img-top" alt="Matcha Cookies">
+                    <div class="card-body text-center">
+                        <h5>Cornflake Madu</h5>
+                        <p class="text-muted">RM22</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="alm.jpg" class="card-img-top" alt="Red Velvet">
+                    <div class="card-body text-center">
+                        <h5>Almond Crunch Rookie</h5>
+                        <p class="text-muted">RM23</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+                    </div>
+                </div>
+            </div>
+			<div <div class="col-md-6 col-lg-4">
+                <div class="card h-100">
+                    <img src="arabs.jpg" class="card-img-top" alt="Suji Cookies">
+                    <div class="card-body text-center">
+                        <h5>Cookies Arab Susu</h5>
+                        <p class="text-muted">RM17</p>
+                        <button class="btn btn-order w-100">Order Now</button>
+        </div>
+    </section>
+</div>
+
+<footer class="text-center p-4 mt-5 bg-dark text-white">
+    <p>&copy; 2026 Sweet Raya Cookies Shop | <a href="contact.html" class="text-warning">Contact Us</a></p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

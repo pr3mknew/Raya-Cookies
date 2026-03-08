@@ -1,0 +1,97 @@
+/* Custom variables for a festive Raya theme */
+:root {
+    --raya-gold: #D4AF37;
+    --raya-green: #2E7D32;
+    --raya-cream: #FFFDD0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--raya-cream);
+    color: #333;
+}
+
+/* --- NAVIGATION & LOGO ANIMATION --- */
+
+.logo-container {
+    position: relative;
+    display: inline-block;
+    padding: 8px; /* Space for the "lights" to glow */
+}
+
+.navbar-logo {
+    border-radius: 50%; /* Makes the logo circular */
+    position: relative;
+    z-index: 2;
+}
+
+/* --- UPDATED LOGO ANIMATION (Bright Blue, Green, Red) --- */
+
+.logo-container::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    border-radius: 50%;
+    /* Starting with a bright Green/Blue base */
+    box-shadow: 0 0 20px #00FF00, 0 0 40px #0000FF;
+    animation: rayaBlink 2s infinite alternate;
+    z-index: 1;
+}
+
+@keyframes rayaBlink {
+    0% { 
+        opacity: 0.5; 
+        transform: scale(0.95); 
+        /* Bright Green and Blue */
+        box-shadow: 0 0 30px #00FF00, 0 0 60px #0000FF; 
+    }
+    50% {
+        /* Transitioning through Red for extra brightness */
+        box-shadow: 0 0 40px #FF0000, 0 0 80px #FF0000;
+    }
+    100% { 
+        opacity: 1; 
+        transform: scale(1.1); 
+        /* Intense mix of Red and Blue */
+        box-shadow: 0 0 50px #FF0000, 0 0 100px #0000FF;
+    }
+}
+
+/* --- HERO SECTION --- */
+#home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("logo.png");
+    background-size: cover;
+    background-position: center;
+    color: rgb(236, 236, 236);
+    height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+/* --- SECTION SPACING --- */
+section {
+    padding: 60px 0;
+}
+
+/* --- BOOTSTRAP CARD CUSTOMIZATION --- */
+.card {
+    border: none;
+    transition: transform 0.3s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.btn-order {
+    background-color: var(--raya-green);
+    color: white;
+    border-radius: 20px;
+}
+
+/* --- CONTACT PAGE STYLES --- */
+.contact-info i {
+    color: var(--raya-green);
+    margin-right: 10px;
+}
